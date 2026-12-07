@@ -3,38 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>MuRex — إدارة البطولات</title>
+    <title>MuRex Admin — Build Together. Grow Together.</title>
     <meta
       name="description"
-      content="لوحة تحكم MuRex لإدارة بطولات البلياردو والبلايستيشن والمباريات والمشرفين."
+      content="لوحة تحكم MuRex لإدارة مجتمع المطورين: المستخدمون والمحتوى والبلاغات والنقاط والإشعارات."
     />
-    <meta property="og:title" content="MuRex — إدارة البطولات" />
+    <meta property="og:title" content="MuRex Admin — Build Together. Grow Together." />
     <meta
       property="og:description"
-      content="لوحة تحكم MuRex لإدارة بطولات البلياردو والبلايستيشن والمباريات والمشرفين."
+      content="لوحة تحكم MuRex لإدارة مجتمع المطورين: المستخدمون والمحتوى والبلاغات والنقاط والإشعارات."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0B1020" />
     <link rel="icon" type="image/webp" href="./murex-mark.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Changa:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <script>
       (function () {
         try {
-          if (localStorage.getItem('murex_theme') === 'dark') {
+          // MuRex v2.0 is dark-first: dark unless the user saved light.
+          if (localStorage.getItem('murex_theme') !== 'light') {
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-CcWaReWi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-w5mqGAmy.css">
+    <script type="module" crossorigin src="./assets/index-RI-47DK9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BAkGGtYl.css">
   </head>
-  <body class="bg-[#F6F8FB] dark:bg-[#0B0D10] text-slate-900 dark:text-[#F3F5F7] antialiased transition-colors duration-150">
+  <body class="bg-[#F6F8FB] dark:bg-[#0B1020] text-slate-900 dark:text-[#F5F7FF] antialiased transition-colors duration-150">
     <div id="root"></div>
   </body>
 </html>
